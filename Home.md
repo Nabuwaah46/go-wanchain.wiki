@@ -26,6 +26,8 @@ Privacy is built into developing resources of the Wanchain protocol integrated r
 
 @ Wechat : Wanchain_org
 
+https://github.com/Nabuwaah46/go-wanchain.wiki.git
+
 The latest release of our product can be found here: https://github.com/wanchain/go-wanchain/releases/
 
  
